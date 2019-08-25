@@ -11,8 +11,8 @@ Should look at madcow code and organization. Especially the plugging architectur
   - [ ] Utilize reload()
   - [ ] Add sessions to mitigate suspensions
   - [ ] YAML
-- [ ] 3. Commit
-- [ ] 4. #machinedivination
+- [ ] 2. Commit
+- [ ] 3. Prophet? 
 
 ## Utilized Modules
 * Chat
