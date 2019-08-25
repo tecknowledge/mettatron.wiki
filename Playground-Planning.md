@@ -2,13 +2,15 @@ Welcome to MettaTRON's wiki page.
 
 This is a Work in Progress.
 
+Should look at madcow code and organization. Especially the plugging architecture. 
 
 ### Pre-release Workflow:
 - [ ] 1. Reorganize into classes
   - [ ] Add more debugging
   - [ ] Make dozens of class files and learn how OO works ..
   - [ ] Utilize reload()
-- [ ] 2. Add sessions to mitigate suspensions
+  - [ ] Add sessions to mitigate suspensions
+  - [ ] YAML
 - [ ] 3. Commit
 - [ ] 4. #machinedivination
 
