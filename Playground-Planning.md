@@ -6,10 +6,10 @@ Should look at madcow code and organization. Especially the plugging architectur
 
 ### Pre-release Workflow:
 - [ ] 1. Reorganize into classes
-  - [ ] Add more debugging
   - [ ] Make dozens of class files and learn how OO works ..
-  - [ ] Utilize reload()
-  - [ ] Add sessions to mitigate suspensions
+  - [ ] Add more debugging
+  - [ ] Utilize reload() for modules
+  - [x] Add sessions to mitigate suspensions
   - [ ] YAML
   - [ ] Virtualenv..
 - [ ] 2. Commie
