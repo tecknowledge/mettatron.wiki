@@ -11,7 +11,8 @@ Should look at madcow code and organization. Especially the plugging architectur
   - [ ] Utilize reload()
   - [ ] Add sessions to mitigate suspensions
   - [ ] YAML
-- [ ] 2. Commit
+  - [ ] Virtualenv..
+- [ ] 2. Commie
 - [ ] 3. Prophet? 
 
 ## Utilized Modules
